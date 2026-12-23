@@ -1,0 +1,2114 @@
+{
+ "_note": "Generic items, no brands. Prices are rough US price bands in dollars for planning only, not live prices: always check current prices.",
+ "items": [
+  {
+   "id": "underbed-bin-low",
+   "name": "Under-bed rolling bin, low (6 in tall)",
+   "category": "storage",
+   "low": 12,
+   "high": 25,
+   "place": "under-bed",
+   "footprint": [
+    36,
+    18
+   ],
+   "height": 6,
+   "tags": [
+    "storage"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 2,
+   "group": "underbed-bin",
+   "keywords": [
+    "under bed bin",
+    "underbed bin",
+    "under-bed storage"
+   ]
+  },
+  {
+   "id": "underbed-bin-tall",
+   "name": "Under-bed bin, tall (11 in)",
+   "category": "storage",
+   "low": 15,
+   "high": 30,
+   "place": "under-bed",
+   "footprint": [
+    36,
+    18
+   ],
+   "height": 11,
+   "tags": [
+    "storage"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 2,
+   "group": "underbed-bin",
+   "keywords": [
+    "tall under bed bin"
+   ]
+  },
+  {
+   "id": "underbed-shoe",
+   "name": "Under-bed shoe organizer (5 in)",
+   "category": "storage",
+   "low": 12,
+   "high": 22,
+   "place": "under-bed",
+   "footprint": [
+    30,
+    24
+   ],
+   "height": 5,
+   "tags": [
+    "storage"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "underbed-shoe",
+   "keywords": [
+    "under bed shoe"
+   ]
+  },
+  {
+   "id": "bed-risers",
+   "name": "Bed risers (set of 4)",
+   "category": "storage",
+   "low": 15,
+   "high": 30,
+   "place": "bed",
+   "footprint": null,
+   "height": null,
+   "tags": [
+    "storage"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": true,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "bed-risers",
+   "keywords": [
+    "bed riser",
+    "risers"
+   ]
+  },
+  {
+   "id": "over-door-organizer",
+   "name": "Over-the-door pocket organizer",
+   "category": "storage",
+   "low": 12,
+   "high": 25,
+   "place": "door",
+   "footprint": null,
+   "height": null,
+   "tags": [
+    "storage"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "door-1",
+   "keywords": [
+    "over the door organizer",
+    "door organizer"
+   ]
+  },
+  {
+   "id": "over-door-hooks",
+   "name": "Over-the-door hook rack",
+   "category": "storage",
+   "low": 8,
+   "high": 18,
+   "place": "door",
+   "footprint": null,
+   "height": null,
+   "tags": [
+    "storage"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "door-2",
+   "keywords": [
+    "over door hooks",
+    "door hooks"
+   ]
+  },
+  {
+   "id": "over-door-shoe-rack",
+   "name": "Over-the-door shoe rack",
+   "category": "storage",
+   "low": 12,
+   "high": 25,
+   "place": "door",
+   "footprint": null,
+   "height": null,
+   "tags": [
+    "storage"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "door-1",
+   "keywords": [
+    "shoe rack door"
+   ]
+  },
+  {
+   "id": "adhesive-hooks",
+   "name": "Removable adhesive hooks (pack)",
+   "category": "storage",
+   "low": 6,
+   "high": 15,
+   "place": "wall",
+   "footprint": [
+    6,
+    2
+   ],
+   "height": null,
+   "tags": [
+    "storage",
+    "hosting"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "adhesive-hooks",
+   "keywords": [
+    "command hooks",
+    "adhesive hooks",
+    "sticky hooks"
+   ]
+  },
+  {
+   "id": "adhesive-shelf",
+   "name": "Removable adhesive wall shelf",
+   "category": "storage",
+   "low": 12,
+   "high": 25,
+   "place": "wall",
+   "footprint": [
+    16,
+    5
+   ],
+   "height": null,
+   "tags": [
+    "storage",
+    "study"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": true,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "adhesive-shelf",
+   "keywords": [
+    "adhesive shelf",
+    "wall shelf",
+    "floating shelf"
+   ]
+  },
+  {
+   "id": "rolling-cart",
+   "name": "3-tier rolling cart",
+   "category": "storage",
+   "low": 20,
+   "high": 40,
+   "place": "floor",
+   "footprint": [
+    16,
+    12
+   ],
+   "height": null,
+   "tags": [
+    "storage",
+    "study"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "rolling-cart",
+   "keywords": [
+    "rolling cart",
+    "utility cart"
+   ]
+  },
+  {
+   "id": "stackable-drawers",
+   "name": "Stackable plastic drawers (3 drawers)",
+   "category": "storage",
+   "low": 20,
+   "high": 40,
+   "place": "floor",
+   "footprint": [
+    14,
+    18
+   ],
+   "height": null,
+   "tags": [
+    "storage"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "stackable-drawers",
+   "keywords": [
+    "plastic drawers",
+    "drawer unit"
+   ]
+  },
+  {
+   "id": "hanging-closet-shelves",
+   "name": "Hanging fabric closet shelves",
+   "category": "storage",
+   "low": 12,
+   "high": 25,
+   "place": "wardrobe",
+   "footprint": null,
+   "height": null,
+   "tags": [
+    "storage"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "hanging-closet-shelves",
+   "keywords": [
+    "hanging shelves",
+    "closet organizer"
+   ]
+  },
+  {
+   "id": "slim-hangers",
+   "name": "Slim non-slip hangers (30-pack)",
+   "category": "storage",
+   "low": 15,
+   "high": 30,
+   "place": "wardrobe",
+   "footprint": null,
+   "height": null,
+   "tags": [
+    "storage"
+   ],
+   "essential": true,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "slim-hangers",
+   "keywords": [
+    "hangers"
+   ]
+  },
+  {
+   "id": "floor-shoe-rack",
+   "name": "Stackable shoe rack (floor)",
+   "category": "storage",
+   "low": 15,
+   "high": 30,
+   "place": "floor",
+   "footprint": [
+    24,
+    10
+   ],
+   "height": null,
+   "tags": [
+    "storage"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "floor-shoe-rack",
+   "keywords": [
+    "shoe rack"
+   ]
+  },
+  {
+   "id": "storage-ottoman",
+   "name": "Folding storage ottoman (doubles as a seat)",
+   "category": "storage",
+   "low": 20,
+   "high": 40,
+   "place": "floor",
+   "footprint": [
+    15,
+    15
+   ],
+   "height": null,
+   "tags": [
+    "storage",
+    "hosting"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "storage-ottoman",
+   "keywords": [
+    "ottoman",
+    "storage cube seat"
+   ]
+  },
+  {
+   "id": "vacuum-bags",
+   "name": "Vacuum storage bags (set)",
+   "category": "storage",
+   "low": 15,
+   "high": 30,
+   "place": "none",
+   "footprint": null,
+   "height": null,
+   "tags": [
+    "storage"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "vacuum-bags",
+   "keywords": [
+    "vacuum bags",
+    "space bags"
+   ]
+  },
+  {
+   "id": "wardrobe-top-bins",
+   "name": "Fabric bins with lids, set of 3 (for the wardrobe top)",
+   "category": "storage",
+   "low": 15,
+   "high": 30,
+   "place": "wardrobe",
+   "footprint": null,
+   "height": null,
+   "tags": [
+    "storage"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "wardrobe-top-bins",
+   "keywords": [
+    "fabric bins",
+    "storage bins"
+   ]
+  },
+  {
+   "id": "bedside-caddy",
+   "name": "Bedside caddy (tucks under the mattress)",
+   "category": "storage",
+   "low": 10,
+   "high": 20,
+   "place": "bed",
+   "footprint": null,
+   "height": null,
+   "tags": [
+    "storage",
+    "study",
+    "sleep"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "bedside-caddy",
+   "keywords": [
+    "bed caddy",
+    "bedside organizer"
+   ]
+  },
+  {
+   "id": "desk-hutch",
+   "name": "Desk hutch / shelf riser",
+   "category": "storage",
+   "low": 25,
+   "high": 55,
+   "place": "desk",
+   "footprint": null,
+   "height": null,
+   "tags": [
+    "storage",
+    "study"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "desk-hutch",
+   "keywords": [
+    "hutch",
+    "desk shelf"
+   ]
+  },
+  {
+   "id": "drawer-organizer",
+   "name": "Drawer organizer trays",
+   "category": "storage",
+   "low": 8,
+   "high": 15,
+   "place": "dresser",
+   "footprint": null,
+   "height": null,
+   "tags": [
+    "storage"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "drawer-organizer",
+   "keywords": [
+    "drawer dividers"
+   ]
+  },
+  {
+   "id": "tension-rod",
+   "name": "Tension rod (adds a second hanging bar)",
+   "category": "storage",
+   "low": 8,
+   "high": 15,
+   "place": "wardrobe",
+   "footprint": null,
+   "height": null,
+   "tags": [
+    "storage"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "tension-rod",
+   "keywords": [
+    "tension rod"
+   ]
+  },
+  {
+   "id": "collapsible-hamper",
+   "name": "Collapsible laundry hamper",
+   "category": "storage",
+   "low": 10,
+   "high": 25,
+   "place": "floor",
+   "footprint": [
+    14,
+    14
+   ],
+   "height": null,
+   "tags": [],
+   "essential": true,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "hamper",
+   "keywords": [
+    "hamper",
+    "laundry basket"
+   ]
+  },
+  {
+   "id": "laundry-bag",
+   "name": "Laundry bag with shoulder strap",
+   "category": "storage",
+   "low": 8,
+   "high": 15,
+   "place": "none",
+   "footprint": null,
+   "height": null,
+   "tags": [],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "hamper",
+   "keywords": [
+    "laundry bag"
+   ]
+  },
+  {
+   "id": "trash-can",
+   "name": "Small trash can with lid",
+   "category": "basics",
+   "low": 8,
+   "high": 20,
+   "place": "floor",
+   "footprint": [
+    10,
+    10
+   ],
+   "height": null,
+   "tags": [],
+   "essential": true,
+   "shared": true,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "trash-can",
+   "keywords": [
+    "trash can",
+    "garbage can",
+    "bin"
+   ]
+  },
+  {
+   "id": "shower-caddy",
+   "name": "Portable shower caddy",
+   "category": "basics",
+   "low": 10,
+   "high": 25,
+   "place": "none",
+   "footprint": null,
+   "height": null,
+   "tags": [],
+   "essential": true,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "shower-caddy",
+   "keywords": [
+    "shower caddy"
+   ]
+  },
+  {
+   "id": "cleaning-kit",
+   "name": "Small cleaning kit (wipes, cloths, spray)",
+   "category": "basics",
+   "low": 10,
+   "high": 20,
+   "place": "none",
+   "footprint": null,
+   "height": null,
+   "tags": [],
+   "essential": true,
+   "shared": true,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "cleaning-kit",
+   "keywords": [
+    "cleaning supplies",
+    "wipes"
+   ]
+  },
+  {
+   "id": "handheld-vacuum",
+   "name": "Cordless handheld vacuum",
+   "category": "basics",
+   "low": 30,
+   "high": 60,
+   "place": "none",
+   "footprint": null,
+   "height": null,
+   "tags": [
+    "hosting"
+   ],
+   "essential": false,
+   "shared": true,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": true,
+   "max_qty": 1,
+   "group": "handheld-vacuum",
+   "keywords": [
+    "vacuum",
+    "dustbuster"
+   ]
+  },
+  {
+   "id": "first-aid-kit",
+   "name": "Small first-aid kit",
+   "category": "basics",
+   "low": 10,
+   "high": 20,
+   "place": "none",
+   "footprint": null,
+   "height": null,
+   "tags": [],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "first-aid-kit",
+   "keywords": [
+    "first aid"
+   ]
+  },
+  {
+   "id": "door-mirror",
+   "name": "Over-the-door full-length mirror",
+   "category": "basics",
+   "low": 20,
+   "high": 40,
+   "place": "door",
+   "footprint": null,
+   "height": null,
+   "tags": [],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "door-mirror",
+   "keywords": [
+    "mirror",
+    "full length mirror"
+   ]
+  },
+  {
+   "id": "desk-lamp-led",
+   "name": "LED desk lamp (adjustable)",
+   "category": "lighting",
+   "low": 15,
+   "high": 35,
+   "place": "desk",
+   "footprint": null,
+   "height": null,
+   "tags": [
+    "study",
+    "sleep"
+   ],
+   "essential": true,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": true,
+   "max_qty": 1,
+   "group": "desk-lamp",
+   "keywords": [
+    "desk lamp",
+    "lamp"
+   ]
+  },
+  {
+   "id": "clip-lamp",
+   "name": "Clip-on LED lamp (for a lofted or bunk bed)",
+   "category": "lighting",
+   "low": 10,
+   "high": 25,
+   "place": "bed",
+   "footprint": null,
+   "height": null,
+   "tags": [
+    "sleep",
+    "study"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": true,
+   "max_qty": 1,
+   "group": "clip-lamp",
+   "keywords": [
+    "clip lamp",
+    "clamp lamp",
+    "bed lamp"
+   ]
+  },
+  {
+   "id": "floor-lamp-led",
+   "name": "Slim LED floor lamp",
+   "category": "lighting",
+   "low": 20,
+   "high": 45,
+   "place": "floor",
+   "footprint": [
+    10,
+    10
+   ],
+   "height": null,
+   "tags": [
+    "hosting"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": true,
+   "max_qty": 1,
+   "group": "floor-lamp-led",
+   "keywords": [
+    "floor lamp",
+    "torchiere"
+   ]
+  },
+  {
+   "id": "string-lights-led",
+   "name": "LED string lights (USB or battery)",
+   "category": "lighting",
+   "low": 8,
+   "high": 20,
+   "place": "wall",
+   "footprint": [
+    36,
+    1
+   ],
+   "height": null,
+   "tags": [
+    "hosting"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": true,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "string-lights-led",
+   "keywords": [
+    "string lights",
+    "fairy lights",
+    "led strip",
+    "led lights",
+    "christmas lights"
+   ]
+  },
+  {
+   "id": "night-light",
+   "name": "Plug-in LED night light",
+   "category": "lighting",
+   "low": 6,
+   "high": 12,
+   "place": "none",
+   "footprint": null,
+   "height": null,
+   "tags": [
+    "sleep"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": true,
+   "max_qty": 1,
+   "group": "night-light",
+   "keywords": [
+    "night light"
+   ]
+  },
+  {
+   "id": "stick-on-light-bar",
+   "name": "Stick-on LED light bar (under a shelf or hutch)",
+   "category": "lighting",
+   "low": 10,
+   "high": 20,
+   "place": "desk",
+   "footprint": null,
+   "height": null,
+   "tags": [
+    "study"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "stick-on-light-bar",
+   "keywords": [
+    "light bar",
+    "under cabinet light"
+   ]
+  },
+  {
+   "id": "sunrise-alarm",
+   "name": "Sunrise alarm clock light",
+   "category": "lighting",
+   "low": 25,
+   "high": 50,
+   "place": "none",
+   "footprint": null,
+   "height": null,
+   "tags": [
+    "sleep"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": true,
+   "max_qty": 1,
+   "group": "sunrise-alarm",
+   "keywords": [
+    "sunrise alarm",
+    "wake up light"
+   ]
+  },
+  {
+   "id": "halogen-lamp",
+   "name": "Halogen lamp",
+   "category": "lighting",
+   "low": 20,
+   "high": 50,
+   "place": "floor",
+   "footprint": [
+    12,
+    12
+   ],
+   "height": null,
+   "tags": [],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": true,
+   "auto": false,
+   "power": false,
+   "max_qty": 1,
+   "group": "halogen-lamp",
+   "keywords": [
+    "halogen"
+   ]
+  },
+  {
+   "id": "twin-xl-sheets",
+   "name": "Twin XL sheet set",
+   "category": "bedding",
+   "low": 20,
+   "high": 45,
+   "place": "bed",
+   "footprint": null,
+   "height": null,
+   "tags": [
+    "sleep"
+   ],
+   "essential": true,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "twin-xl-sheets",
+   "keywords": [
+    "sheets",
+    "sheet set",
+    "twin xl sheets"
+   ]
+  },
+  {
+   "id": "mattress-protector",
+   "name": "Twin XL waterproof mattress protector",
+   "category": "bedding",
+   "low": 15,
+   "high": 30,
+   "place": "bed",
+   "footprint": null,
+   "height": null,
+   "tags": [
+    "sleep"
+   ],
+   "essential": true,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "mattress-protector",
+   "keywords": [
+    "mattress protector",
+    "mattress cover",
+    "mattress encasement"
+   ]
+  },
+  {
+   "id": "mattress-topper",
+   "name": "Twin XL mattress topper (2-3 in foam)",
+   "category": "bedding",
+   "low": 35,
+   "high": 80,
+   "place": "bed",
+   "footprint": null,
+   "height": null,
+   "tags": [
+    "sleep"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "mattress-topper",
+   "keywords": [
+    "mattress topper",
+    "topper",
+    "mattress pad"
+   ]
+  },
+  {
+   "id": "comforter",
+   "name": "Twin XL comforter or duvet",
+   "category": "bedding",
+   "low": 30,
+   "high": 70,
+   "place": "bed",
+   "footprint": null,
+   "height": null,
+   "tags": [
+    "sleep"
+   ],
+   "essential": true,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "comforter",
+   "keywords": [
+    "comforter",
+    "duvet",
+    "blanket"
+   ]
+  },
+  {
+   "id": "pillow",
+   "name": "Pillow",
+   "category": "bedding",
+   "low": 10,
+   "high": 30,
+   "place": "bed",
+   "footprint": null,
+   "height": null,
+   "tags": [
+    "sleep"
+   ],
+   "essential": true,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "pillow",
+   "keywords": [
+    "pillow",
+    "pillows"
+   ]
+  },
+  {
+   "id": "blackout-curtain",
+   "name": "Blackout curtain panel + tension rod (no screws)",
+   "category": "bedding",
+   "low": 20,
+   "high": 40,
+   "place": "window",
+   "footprint": null,
+   "height": null,
+   "tags": [
+    "sleep"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": true,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "blackout-curtain",
+   "keywords": [
+    "blackout curtain",
+    "curtains",
+    "blackout"
+   ]
+  },
+  {
+   "id": "sleep-kit",
+   "name": "Sleep mask + earplugs",
+   "category": "bedding",
+   "low": 8,
+   "high": 18,
+   "place": "none",
+   "footprint": null,
+   "height": null,
+   "tags": [
+    "sleep"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "sleep-kit",
+   "keywords": [
+    "sleep mask",
+    "earplugs",
+    "eye mask"
+   ]
+  },
+  {
+   "id": "backrest-pillow",
+   "name": "Backrest reading pillow (turns the bed into a couch)",
+   "category": "bedding",
+   "low": 20,
+   "high": 45,
+   "place": "bed",
+   "footprint": null,
+   "height": null,
+   "tags": [
+    "hosting",
+    "study"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "backrest-pillow",
+   "keywords": [
+    "backrest pillow",
+    "reading pillow",
+    "husband pillow"
+   ]
+  },
+  {
+   "id": "long-bed-skirt",
+   "name": "Extra-long bed skirt (hides under-bed storage)",
+   "category": "bedding",
+   "low": 15,
+   "high": 30,
+   "place": "under-bed",
+   "footprint": null,
+   "height": 0,
+   "tags": [
+    "storage"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "long-bed-skirt",
+   "keywords": [
+    "bed skirt"
+   ]
+  },
+  {
+   "id": "throw-blanket",
+   "name": "Throw blanket",
+   "category": "bedding",
+   "low": 12,
+   "high": 30,
+   "place": "none",
+   "footprint": null,
+   "height": null,
+   "tags": [
+    "hosting"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "throw-blanket",
+   "keywords": [
+    "throw",
+    "throw blanket"
+   ]
+  },
+  {
+   "id": "white-noise",
+   "name": "White noise machine",
+   "category": "bedding",
+   "low": 20,
+   "high": 40,
+   "place": "none",
+   "footprint": null,
+   "height": null,
+   "tags": [
+    "sleep"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": true,
+   "max_qty": 1,
+   "group": "white-noise",
+   "keywords": [
+    "white noise",
+    "sound machine"
+   ]
+  },
+  {
+   "id": "power-strip-surge",
+   "name": "Surge-protected power strip (UL listed)",
+   "category": "desk",
+   "low": 12,
+   "high": 30,
+   "place": "desk",
+   "footprint": null,
+   "height": null,
+   "tags": [
+    "study"
+   ],
+   "essential": true,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "power-strip-surge",
+   "keywords": [
+    "power strip",
+    "surge protector"
+   ]
+  },
+  {
+   "id": "monitor-riser",
+   "name": "Laptop or monitor riser with storage",
+   "category": "desk",
+   "low": 15,
+   "high": 35,
+   "place": "desk",
+   "footprint": null,
+   "height": null,
+   "tags": [
+    "study"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "monitor-riser",
+   "keywords": [
+    "monitor riser",
+    "laptop stand",
+    "monitor stand"
+   ]
+  },
+  {
+   "id": "desk-organizer",
+   "name": "Desk organizer caddy",
+   "category": "desk",
+   "low": 8,
+   "high": 20,
+   "place": "desk",
+   "footprint": null,
+   "height": null,
+   "tags": [
+    "study",
+    "storage"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "desk-organizer",
+   "keywords": [
+    "desk organizer"
+   ]
+  },
+  {
+   "id": "cable-clips",
+   "name": "Cable clips / cord organizer",
+   "category": "desk",
+   "low": 6,
+   "high": 12,
+   "place": "desk",
+   "footprint": null,
+   "height": null,
+   "tags": [
+    "study"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "cable-clips",
+   "keywords": [
+    "cable clips",
+    "cord organizer",
+    "cable management"
+   ]
+  },
+  {
+   "id": "adhesive-whiteboard",
+   "name": "Removable adhesive whiteboard",
+   "category": "desk",
+   "low": 10,
+   "high": 25,
+   "place": "wall",
+   "footprint": [
+    24,
+    1
+   ],
+   "height": null,
+   "tags": [
+    "study"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "adhesive-whiteboard",
+   "keywords": [
+    "whiteboard",
+    "dry erase"
+   ]
+  },
+  {
+   "id": "cork-tiles",
+   "name": "Removable adhesive cork tiles",
+   "category": "desk",
+   "low": 10,
+   "high": 20,
+   "place": "wall",
+   "footprint": [
+    24,
+    1
+   ],
+   "height": null,
+   "tags": [
+    "study"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "cork-tiles",
+   "keywords": [
+    "corkboard",
+    "cork board",
+    "bulletin board"
+   ]
+  },
+  {
+   "id": "seat-cushion",
+   "name": "Desk chair seat cushion",
+   "category": "desk",
+   "low": 15,
+   "high": 35,
+   "place": "desk",
+   "footprint": null,
+   "height": null,
+   "tags": [
+    "study"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "seat-cushion",
+   "keywords": [
+    "seat cushion",
+    "chair cushion"
+   ]
+  },
+  {
+   "id": "footrest",
+   "name": "Under-desk footrest",
+   "category": "desk",
+   "low": 15,
+   "high": 30,
+   "place": "desk",
+   "footprint": null,
+   "height": null,
+   "tags": [
+    "study"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "footrest",
+   "keywords": [
+    "footrest"
+   ]
+  },
+  {
+   "id": "bookends",
+   "name": "Bookends",
+   "category": "desk",
+   "low": 8,
+   "high": 15,
+   "place": "desk",
+   "footprint": null,
+   "height": null,
+   "tags": [
+    "study"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "bookends",
+   "keywords": [
+    "bookends"
+   ]
+  },
+  {
+   "id": "clip-fan",
+   "name": "Clip-on desk fan",
+   "category": "desk",
+   "low": 12,
+   "high": 25,
+   "place": "desk",
+   "footprint": null,
+   "height": null,
+   "tags": [
+    "sleep",
+    "study"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": true,
+   "max_qty": 1,
+   "group": "clip-fan",
+   "keywords": [
+    "clip fan",
+    "desk fan",
+    "usb fan"
+   ]
+  },
+  {
+   "id": "extension-cord-plain",
+   "name": "Plain extension cord (no surge protection)",
+   "category": "desk",
+   "low": 5,
+   "high": 15,
+   "place": "none",
+   "footprint": null,
+   "height": null,
+   "tags": [],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": true,
+   "auto": false,
+   "power": false,
+   "max_qty": 1,
+   "group": "extension-cord-plain",
+   "keywords": [
+    "extension cord",
+    "extension cable"
+   ]
+  },
+  {
+   "id": "rug-4x6",
+   "name": "Area rug, 4x6 ft",
+   "category": "comfort",
+   "low": 30,
+   "high": 70,
+   "place": "floor",
+   "footprint": [
+    72,
+    48
+   ],
+   "height": null,
+   "tags": [
+    "hosting"
+   ],
+   "essential": false,
+   "shared": true,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "rug",
+   "keywords": [
+    "rug 4x6",
+    "area rug"
+   ]
+  },
+  {
+   "id": "rug-3x5",
+   "name": "Area rug, 3x5 ft",
+   "category": "comfort",
+   "low": 20,
+   "high": 45,
+   "place": "floor",
+   "footprint": [
+    60,
+    36
+   ],
+   "height": null,
+   "tags": [
+    "hosting"
+   ],
+   "essential": false,
+   "shared": true,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "rug",
+   "keywords": [
+    "rug",
+    "small rug",
+    "rug 3x5"
+   ]
+  },
+  {
+   "id": "floor-cushions",
+   "name": "Floor cushions (set of 2, stackable)",
+   "category": "comfort",
+   "low": 25,
+   "high": 50,
+   "place": "floor",
+   "footprint": [
+    24,
+    24
+   ],
+   "height": null,
+   "tags": [
+    "hosting"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "floor-cushions",
+   "keywords": [
+    "floor cushions",
+    "floor pillows",
+    "poufs"
+   ]
+  },
+  {
+   "id": "folding-stool",
+   "name": "Folding stool (extra seat that folds flat)",
+   "category": "comfort",
+   "low": 15,
+   "high": 30,
+   "place": "floor",
+   "footprint": [
+    14,
+    14
+   ],
+   "height": null,
+   "tags": [
+    "hosting"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "folding-stool",
+   "keywords": [
+    "stool",
+    "folding chair",
+    "extra chair"
+   ]
+  },
+  {
+   "id": "tower-fan",
+   "name": "Slim tower fan",
+   "category": "comfort",
+   "low": 25,
+   "high": 50,
+   "place": "floor",
+   "footprint": [
+    12,
+    12
+   ],
+   "height": null,
+   "tags": [
+    "sleep"
+   ],
+   "essential": false,
+   "shared": true,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": true,
+   "max_qty": 1,
+   "group": "fan",
+   "keywords": [
+    "fan",
+    "tower fan",
+    "box fan"
+   ]
+  },
+  {
+   "id": "mini-fridge",
+   "name": "Compact mini fridge (about 3 cu ft)",
+   "category": "comfort",
+   "low": 120,
+   "high": 200,
+   "place": "floor",
+   "footprint": [
+    19,
+    18
+   ],
+   "height": null,
+   "tags": [],
+   "essential": false,
+   "shared": true,
+   "permission": true,
+   "banned": false,
+   "auto": false,
+   "power": true,
+   "max_qty": 1,
+   "group": "mini-fridge",
+   "keywords": [
+    "mini fridge",
+    "minifridge",
+    "fridge"
+   ]
+  },
+  {
+   "id": "microwave",
+   "name": "Compact microwave",
+   "category": "comfort",
+   "low": 60,
+   "high": 100,
+   "place": "floor",
+   "footprint": [
+    18,
+    14
+   ],
+   "height": null,
+   "tags": [],
+   "essential": false,
+   "shared": true,
+   "permission": true,
+   "banned": false,
+   "auto": false,
+   "power": true,
+   "max_qty": 1,
+   "group": "microwave",
+   "keywords": [
+    "microwave"
+   ]
+  },
+  {
+   "id": "electric-kettle",
+   "name": "Electric kettle (auto shut-off)",
+   "category": "comfort",
+   "low": 15,
+   "high": 30,
+   "place": "none",
+   "footprint": null,
+   "height": null,
+   "tags": [],
+   "essential": false,
+   "shared": false,
+   "permission": true,
+   "banned": false,
+   "auto": false,
+   "power": true,
+   "max_qty": 1,
+   "group": "electric-kettle",
+   "keywords": [
+    "kettle",
+    "electric kettle"
+   ]
+  },
+  {
+   "id": "coffee-maker",
+   "name": "Single-serve coffee maker",
+   "category": "comfort",
+   "low": 40,
+   "high": 90,
+   "place": "none",
+   "footprint": null,
+   "height": null,
+   "tags": [],
+   "essential": false,
+   "shared": false,
+   "permission": true,
+   "banned": false,
+   "auto": false,
+   "power": true,
+   "max_qty": 1,
+   "group": "coffee-maker",
+   "keywords": [
+    "coffee maker",
+    "keurig",
+    "coffee machine"
+   ]
+  },
+  {
+   "id": "giant-beanbag",
+   "name": "Giant beanbag (5-6 ft)",
+   "category": "comfort",
+   "low": 80,
+   "high": 200,
+   "place": "floor",
+   "footprint": [
+    66,
+    66
+   ],
+   "height": null,
+   "tags": [
+    "hosting"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": false,
+   "power": false,
+   "max_qty": 1,
+   "group": "giant-beanbag",
+   "keywords": [
+    "giant beanbag",
+    "huge beanbag",
+    "big beanbag",
+    "giant bean bag",
+    "lovesac",
+    "beanbag",
+    "bean bag"
+   ]
+  },
+  {
+   "id": "compact-beanbag",
+   "name": "Compact beanbag chair",
+   "category": "comfort",
+   "low": 30,
+   "high": 60,
+   "place": "floor",
+   "footprint": [
+    30,
+    30
+   ],
+   "height": null,
+   "tags": [
+    "hosting"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "compact-beanbag",
+   "keywords": [
+    "small beanbag",
+    "compact beanbag"
+   ]
+  },
+  {
+   "id": "futon",
+   "name": "Futon",
+   "category": "comfort",
+   "low": 150,
+   "high": 300,
+   "place": "floor",
+   "footprint": [
+    75,
+    34
+   ],
+   "height": null,
+   "tags": [
+    "hosting"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": false,
+   "power": false,
+   "max_qty": 1,
+   "group": "futon",
+   "keywords": [
+    "futon",
+    "couch",
+    "sofa",
+    "loveseat"
+   ]
+  },
+  {
+   "id": "tv",
+   "name": "TV (small)",
+   "category": "comfort",
+   "low": 100,
+   "high": 250,
+   "place": "desk",
+   "footprint": null,
+   "height": null,
+   "tags": [
+    "hosting"
+   ],
+   "essential": false,
+   "shared": true,
+   "permission": false,
+   "banned": false,
+   "auto": false,
+   "power": true,
+   "max_qty": 1,
+   "group": "tv",
+   "keywords": [
+    "tv",
+    "television",
+    "monitor tv"
+   ]
+  },
+  {
+   "id": "gaming-chair",
+   "name": "Gaming chair",
+   "category": "comfort",
+   "low": 120,
+   "high": 250,
+   "place": "floor",
+   "footprint": [
+    27,
+    27
+   ],
+   "height": null,
+   "tags": [],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": false,
+   "power": false,
+   "max_qty": 1,
+   "group": "gaming-chair",
+   "keywords": [
+    "gaming chair"
+   ]
+  },
+  {
+   "id": "faux-plant",
+   "name": "Small faux plant",
+   "category": "comfort",
+   "low": 8,
+   "high": 20,
+   "place": "none",
+   "footprint": null,
+   "height": null,
+   "tags": [],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "faux-plant",
+   "keywords": [
+    "plant",
+    "fake plant"
+   ]
+  },
+  {
+   "id": "tapestry",
+   "name": "Wall tapestry (hung with removable hooks)",
+   "category": "comfort",
+   "low": 12,
+   "high": 30,
+   "place": "wall",
+   "footprint": [
+    48,
+    1
+   ],
+   "height": null,
+   "tags": [
+    "hosting"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": true,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "tapestry",
+   "keywords": [
+    "tapestry",
+    "wall hanging"
+   ]
+  },
+  {
+   "id": "photo-clips",
+   "name": "Photo string with clips",
+   "category": "comfort",
+   "low": 8,
+   "high": 15,
+   "place": "wall",
+   "footprint": [
+    36,
+    1
+   ],
+   "height": null,
+   "tags": [
+    "hosting"
+   ],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": false,
+   "auto": true,
+   "power": false,
+   "max_qty": 1,
+   "group": "photo-clips",
+   "keywords": [
+    "photo clips",
+    "photo string",
+    "photo wall"
+   ]
+  },
+  {
+   "id": "candles",
+   "name": "Candles or wax warmer",
+   "category": "comfort",
+   "low": 10,
+   "high": 30,
+   "place": "none",
+   "footprint": null,
+   "height": null,
+   "tags": [],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": true,
+   "auto": false,
+   "power": false,
+   "max_qty": 1,
+   "group": "candles",
+   "keywords": [
+    "candle",
+    "candles",
+    "wax warmer",
+    "incense"
+   ]
+  },
+  {
+   "id": "space-heater",
+   "name": "Space heater",
+   "category": "comfort",
+   "low": 25,
+   "high": 60,
+   "place": "floor",
+   "footprint": [
+    10,
+    10
+   ],
+   "height": null,
+   "tags": [],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": true,
+   "auto": false,
+   "power": false,
+   "max_qty": 1,
+   "group": "space-heater",
+   "keywords": [
+    "space heater",
+    "heater"
+   ]
+  },
+  {
+   "id": "hot-plate",
+   "name": "Hot plate or burner",
+   "category": "comfort",
+   "low": 20,
+   "high": 50,
+   "place": "none",
+   "footprint": null,
+   "height": null,
+   "tags": [],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": true,
+   "auto": false,
+   "power": false,
+   "max_qty": 1,
+   "group": "hot-plate",
+   "keywords": [
+    "hot plate",
+    "burner",
+    "induction cooktop"
+   ]
+  },
+  {
+   "id": "toaster-oven",
+   "name": "Toaster oven or air fryer",
+   "category": "comfort",
+   "low": 40,
+   "high": 100,
+   "place": "none",
+   "footprint": null,
+   "height": null,
+   "tags": [],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": true,
+   "auto": false,
+   "power": false,
+   "max_qty": 1,
+   "group": "toaster-oven",
+   "keywords": [
+    "toaster",
+    "toaster oven",
+    "air fryer"
+   ]
+  },
+  {
+   "id": "nails-screws",
+   "name": "Nails or screws for hanging things",
+   "category": "comfort",
+   "low": 3,
+   "high": 10,
+   "place": "wall",
+   "footprint": null,
+   "height": null,
+   "tags": [],
+   "essential": false,
+   "shared": false,
+   "permission": false,
+   "banned": true,
+   "auto": false,
+   "power": false,
+   "max_qty": 1,
+   "group": "nails-screws",
+   "keywords": [
+    "nails",
+    "screws",
+    "thumbtacks",
+    "push pins"
+   ]
+  }
+ ]
+}

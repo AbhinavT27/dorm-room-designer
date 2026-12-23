@@ -1,0 +1,558 @@
+{
+ "room": {
+  "name": "Birchwood House 3B (made-up single)",
+  "width_in": 132,
+  "depth_in": 156,
+  "width": "11'",
+  "depth": "13'",
+  "grid_in": [
+   132,
+   156
+  ],
+  "unit": "imperial",
+  "ceiling_in": 108,
+  "area_sqft": 143,
+  "shared": false,
+  "estimated": [],
+  "needs_measuring": [],
+  "underbed_in": 6,
+  "loft": "yes",
+  "bunk": "unknown"
+ },
+ "features": {
+  "door": {
+   "kind": "door",
+   "wall": "E",
+   "width": 32,
+   "gw": 33,
+   "start": 117,
+   "swing": "in",
+   "hinge": "left"
+  },
+  "windows": [
+   {
+    "kind": "window",
+    "wall": "W",
+    "width": 40,
+    "gw": 42,
+    "start": 57,
+    "sill": null
+   }
+  ],
+  "radiator": null,
+  "closet": {
+   "kind": "closet",
+   "wall": "N",
+   "width": 30,
+   "gw": 30,
+   "start": 9,
+   "swing": "out",
+   "hinge": "left"
+  },
+  "outlets": [
+   {
+    "wall": "S",
+    "pos": 30
+   }
+  ]
+ },
+ "keep_clear": [
+  {
+   "what": "door swing",
+   "rect": [
+    99,
+    117,
+    33,
+    33
+   ]
+  },
+  {
+   "what": "closet door",
+   "rect": [
+    9,
+    0,
+    30,
+    30
+   ]
+  },
+  {
+   "what": "window (nothing tall in front)",
+   "rect": [
+    0,
+    57,
+    24,
+    42
+   ]
+  }
+ ],
+ "layout": {
+  "strategy": "loft",
+  "strategy_label": "lofted beds with desks underneath",
+  "mirror": null,
+  "score": 92,
+  "free_pct": 82,
+  "free_sqft": 117,
+  "walkway": 30,
+  "tight": false,
+  "reach_pct": 99,
+  "open_patch": [
+   132,
+   78
+  ],
+  "priority_fit": {
+   "sleep": 92,
+   "hosting": 100
+  },
+  "fairness": null,
+  "zones_sqft": null,
+  "sides": null,
+  "pieces": [
+   {
+    "id": 0,
+    "kind": "loft",
+    "owner": "you",
+    "label": "Loft bed (desk under)",
+    "ch": "L",
+    "x": 48,
+    "y": 0,
+    "w": 81,
+    "h": 39,
+    "wall": "N",
+    "mode": "side",
+    "tall": true,
+    "size": [
+     80,
+     39
+    ],
+    "access": [
+     [
+      48,
+      39,
+      81,
+      30
+     ]
+    ]
+   },
+   {
+    "id": 1,
+    "kind": "dresser",
+    "owner": "you",
+    "label": "Dresser",
+    "ch": "R",
+    "x": 0,
+    "y": 135,
+    "w": 30,
+    "h": 21,
+    "wall": "S",
+    "mode": "side",
+    "tall": false,
+    "size": [
+     30,
+     20
+    ],
+    "access": [
+     [
+      0,
+      105,
+      30,
+      30
+     ]
+    ]
+   }
+  ],
+  "unplaced": [],
+  "unreachable": [],
+  "closet_reachable": true,
+  "free_wall": [
+   {
+    "wall": "S",
+    "from": 0,
+    "to": 132,
+    "length": 132,
+    "above": [
+     "your dresser"
+    ]
+   },
+   {
+    "wall": "W",
+    "from": 0,
+    "to": 57,
+    "length": 57,
+    "above": []
+   },
+   {
+    "wall": "W",
+    "from": 97,
+    "to": 156,
+    "length": 59,
+    "above": [
+     "your dresser"
+    ]
+   },
+   {
+    "wall": "E",
+    "from": 0,
+    "to": 117,
+    "length": 117,
+    "above": []
+   }
+  ],
+  "why": [
+   "Kept clear: the door swing, the closet door.",
+   "Every piece is reachable on a 30 in walkway from the door.",
+   "Free floor: 117 sq ft of 143 sq ft (82%).",
+   "Biggest open patch: about 132 x 78 in.",
+   "Bed is at least 94 in from the door.",
+   "Lofting puts each desk under its bed, which frees that desk's floor space."
+  ]
+ },
+ "alternatives": [
+  {
+   "strategy": "standard",
+   "label": "beds on the floor",
+   "score": 90,
+   "free_pct": 77,
+   "eligible": true,
+   "unplaced": 0,
+   "note": ""
+  }
+ ],
+ "ascii": [
+  "####[[[[[[[[[[################################",
+  "#................LLLLLLLLLLLLLLLLLLLLLLLLLLL.#",
+  "#................LLLLLLLLLLLLLLLLLLLLLLLLLLL.#",
+  "#................LLLLLLLLLLLLLLLLLLLLLLLLLLL.#",
+  "#................LLLLLLLLLLLLLLLLLLLLLLLLLLL.#",
+  "#................LLLLLLLLLLLLLLLLLLLLLLLLLLL.#",
+  "#................LLLLLLLLLLLLLLLLLLLLLLLLLLL.#",
+  "#............................................#",
+  "#............................................#",
+  "#............................................#",
+  "~............................................#",
+  "~............................................#",
+  "~............................................#",
+  "~............................................#",
+  "~............................................#",
+  "~............................................#",
+  "~............................................#",
+  "#............................................#",
+  "#............................................#",
+  "#............................................#",
+  "#.................................:::::::::::=",
+  "#.................................:::::::::::=",
+  "#.................................:::::::::::=",
+  "#RRRRRRRRRR.......................:::::::::::=",
+  "#RRRRRRRRRR.......................:::::::::::=",
+  "#RRRRRRRRRR.......................:::::::::::=",
+  "#RRRRRRRRRR..................................#",
+  "##############################################"
+ ],
+ "legend": [
+  "# wall",
+  "= door",
+  ": door swing (kept clear)",
+  "~ window",
+  "% radiator",
+  "[ closet door",
+  ". open floor",
+  "B bed",
+  "D desk",
+  "R dresser",
+  "W wardrobe",
+  "L loft bed with desk under",
+  "K bunk beds",
+  "S bookshelf",
+  "N nightstand",
+  "UPPERCASE = you, lowercase = roommate",
+  "north is up; 1 character = 3 in across, 6 in down"
+ ],
+ "storage_hacks": [
+  {
+   "kind": "under-bed",
+   "text": "Your desk lives under the loft, so under-bed bins are out. Use the wall beside the desk for hooks and a hanging organizer.",
+   "numbers": []
+  },
+  {
+   "kind": "door",
+   "text": "Back of the room door (32 in wide): an over-the-door organizer or hook rack, no nails needed.",
+   "numbers": [
+    32
+   ]
+  },
+  {
+   "kind": "door",
+   "text": "Back of the closet door (30 in): shoes or a second over-door rack.",
+   "numbers": [
+    30
+   ]
+  },
+  {
+   "kind": "vertical",
+   "text": "132 in of open south wall above your dresser: removable adhesive hooks or shelves (no nails).",
+   "numbers": [
+    132
+   ]
+  },
+  {
+   "kind": "vertical",
+   "text": "117 in of open east wall: removable adhesive hooks or shelves (no nails).",
+   "numbers": [
+    117
+   ]
+  },
+  {
+   "kind": "vertical",
+   "text": "59 in of open west wall above your dresser: removable adhesive hooks or shelves (no nails).",
+   "numbers": [
+    59
+   ]
+  },
+  {
+   "kind": "bed",
+   "text": "Bedside caddy on the mattress instead of a nightstand: saves about 18 x 18 in of floor.",
+   "numbers": [
+    18
+   ]
+  }
+ ],
+ "shopping": {
+  "budget": 100.0,
+  "scope": "each",
+  "items": [
+   {
+    "id": "twin-xl-sheets",
+    "name": "Twin XL sheet set",
+    "category": "bedding",
+    "qty": 1,
+    "low": 20,
+    "high": 45,
+    "your_low": 20.0,
+    "your_high": 45.0,
+    "shared": false,
+    "permission": false,
+    "why": "sleep"
+   },
+   {
+    "id": "mattress-protector",
+    "name": "Twin XL waterproof mattress protector",
+    "category": "bedding",
+    "qty": 1,
+    "low": 15,
+    "high": 30,
+    "your_low": 15.0,
+    "your_high": 30.0,
+    "shared": false,
+    "permission": false,
+    "why": "sleep"
+   },
+   {
+    "id": "pillow",
+    "name": "Pillow",
+    "category": "bedding",
+    "qty": 1,
+    "low": 10,
+    "high": 30,
+    "your_low": 10.0,
+    "your_high": 30.0,
+    "shared": false,
+    "permission": false,
+    "why": "sleep"
+   },
+   {
+    "id": "collapsible-hamper",
+    "name": "Collapsible laundry hamper",
+    "category": "storage",
+    "qty": 1,
+    "low": 10,
+    "high": 25,
+    "your_low": 10.0,
+    "your_high": 25.0,
+    "shared": false,
+    "permission": false,
+    "why": "basic"
+   },
+   {
+    "id": "power-strip-surge",
+    "name": "Surge-protected power strip (UL listed)",
+    "category": "desk",
+    "qty": 1,
+    "low": 12,
+    "high": 30,
+    "your_low": 12.0,
+    "your_high": 30.0,
+    "shared": false,
+    "permission": false,
+    "why": "basic"
+   },
+   {
+    "id": "desk-lamp-led",
+    "name": "LED desk lamp (adjustable)",
+    "category": "lighting",
+    "qty": 1,
+    "low": 15,
+    "high": 35,
+    "your_low": 15.0,
+    "your_high": 35.0,
+    "shared": false,
+    "permission": false,
+    "why": "sleep"
+   },
+   {
+    "id": "clip-lamp",
+    "name": "Clip-on LED lamp (for a lofted or bunk bed)",
+    "category": "lighting",
+    "qty": 1,
+    "low": 10,
+    "high": 25,
+    "your_low": 10.0,
+    "your_high": 25.0,
+    "shared": false,
+    "permission": false,
+    "why": "sleep"
+   },
+   {
+    "id": "trash-can",
+    "name": "Small trash can with lid",
+    "category": "basics",
+    "qty": 1,
+    "low": 8,
+    "high": 20,
+    "your_low": 8.0,
+    "your_high": 20.0,
+    "shared": false,
+    "permission": false,
+    "why": "basic"
+   }
+  ],
+  "total_low": 100.0,
+  "total_high": 240.0,
+  "left_low": 0.0,
+  "within_budget_low": true,
+  "over_at_high": true,
+  "priorities": [
+   "sleep",
+   "hosting"
+  ]
+ },
+ "bring": [
+  {
+   "item": "rug",
+   "catalog": "rug-3x5",
+   "flag": null,
+   "footprint": [
+    60,
+    36
+   ],
+   "floor_share_pct": 13,
+   "fits_open_patch": true
+  },
+  {
+   "item": "space heater",
+   "catalog": "space-heater",
+   "flag": {
+    "level": "commonly banned",
+    "rule": "space heaters",
+    "why": "fire risk; the building controls heat"
+   }
+  },
+  {
+   "item": "giant beanbag",
+   "catalog": "giant-beanbag",
+   "flag": {
+    "level": "often needs permission",
+    "rule": "large furniture",
+    "why": "must not block the exit; some halls ban extra furniture"
+   },
+   "footprint": [
+    66,
+    66
+   ],
+   "floor_share_pct": 26,
+   "fits_open_patch": true
+  },
+  {
+   "item": "fairy lights",
+   "catalog": "string-lights-led",
+   "flag": {
+    "level": "often needs permission",
+    "rule": "LED string lights",
+    "why": "some halls restrict decorations near ceilings and sprinklers"
+   }
+  }
+ ],
+ "check_before_bring": [
+  {
+   "item": "space heater",
+   "catalog": "space-heater",
+   "flag": {
+    "level": "commonly banned",
+    "rule": "space heaters",
+    "why": "fire risk; the building controls heat"
+   }
+  },
+  {
+   "item": "giant beanbag",
+   "catalog": "giant-beanbag",
+   "flag": {
+    "level": "often needs permission",
+    "rule": "large furniture",
+    "why": "must not block the exit; some halls ban extra furniture"
+   },
+   "footprint": [
+    66,
+    66
+   ],
+   "floor_share_pct": 26,
+   "fits_open_patch": true
+  },
+  {
+   "item": "fairy lights",
+   "catalog": "string-lights-led",
+   "flag": {
+    "level": "often needs permission",
+    "rule": "LED string lights",
+    "why": "some halls restrict decorations near ceilings and sprinklers"
+   }
+  },
+  {
+   "item": "lofting",
+   "catalog": null,
+   "flag": {
+    "level": "often needs permission",
+    "rule": "lofting or bunking beds",
+    "why": "usually needs the hall's kit or staff"
+   }
+  }
+ ],
+ "roommate_split": null,
+ "safety": [
+  "Nothing in the door swing or the path to the door.",
+  "Never hang anything from sprinkler heads; never cover a smoke detector.",
+  "Keep about 18 in clear below sprinkler heads (loft and wardrobe tops too).",
+  "Rules differ by school: check your housing rules."
+ ],
+ "assumptions": [],
+ "input": {
+  "name": "Birchwood House 3B (made-up single)",
+  "room": "11' x 13'",
+  "ceiling": "9 ft",
+  "door": "east wall, 32\", 6\" from the south corner, swings in",
+  "window": "west wall, 40 in, centered",
+  "closet": "north wall, 30 in door, 8 in from the west corner, swings out",
+  "outlet": "south wall, 30 in from the west",
+  "provided": "twin xl bed, desk 40x22, dresser 30x20",
+  "roommate": "no",
+  "loft": "yes",
+  "underbed": "7 in",
+  "budget": "$100",
+  "priorities": "sleep, hosting",
+  "bring": "rug, space heater, giant beanbag, fairy lights"
+ },
+ "ignored_lines": [],
+ "files": {
+  "plan": ".dorm/plan.json",
+  "png": ".dorm/layout.png",
+  "svg": ".dorm/layout.svg",
+  "png_renderer": "pillow"
+ }
+}

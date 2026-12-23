@@ -1,0 +1,12 @@
+# What Claude typed out from samples/room-photo.png (a made-up photo mockup).
+# Everything here is read off a picture, so it is marked as estimated.
+name: room from your photo
+room: about 11 x 14 ft
+door: east wall, about 32 in, near the south corner, swings in
+window: north wall, about 48 in, centered
+radiator: north wall, under the window, about 48 in wide
+provided: 2 twin xl beds, 2 desks, 2 dressers
+roommate: yes
+budget: $120 each
+priorities: sleep, hosting
+estimated: room, door, window, radiator

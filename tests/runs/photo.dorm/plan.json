@@ -1,0 +1,539 @@
+{
+ "room": {
+  "name": "Your double (from the photo)",
+  "width_in": 132,
+  "depth_in": 180,
+  "width": "11'",
+  "depth": "15'",
+  "grid_in": [
+   132,
+   180
+  ],
+  "unit": "imperial",
+  "ceiling_in": null,
+  "area_sqft": 165,
+  "shared": true,
+  "estimated": [
+   "door",
+   "radiator",
+   "room",
+   "window"
+  ],
+  "needs_measuring": [
+   "room width (wall to wall)",
+   "room depth",
+   "door width and where it sits on the wall"
+  ],
+  "underbed_in": null,
+  "loft": "unknown",
+  "bunk": "no"
+ },
+ "features": {
+  "door": {
+   "kind": "door",
+   "wall": "E",
+   "width": 34,
+   "gw": 36,
+   "start": 144,
+   "swing": "in",
+   "hinge": "left",
+   "estimated": true
+  },
+  "windows": [
+   {
+    "kind": "window",
+    "wall": "N",
+    "width": 50,
+    "gw": 51,
+    "start": 42,
+    "sill": null,
+    "estimated": true
+   }
+  ],
+  "radiator": {
+   "kind": "radiator",
+   "wall": "N",
+   "width": 48,
+   "gw": 48,
+   "start": 42,
+   "depth": 9,
+   "estimated": true
+  },
+  "closet": null,
+  "outlets": []
+ },
+ "keep_clear": [
+  {
+   "what": "door swing",
+   "rect": [
+    96,
+    144,
+    36,
+    36
+   ]
+  },
+  {
+   "what": "radiator + 12 in buffer",
+   "rect": [
+    36,
+    0,
+    60,
+    21
+   ]
+  },
+  {
+   "what": "window (nothing tall in front)",
+   "rect": [
+    42,
+    0,
+    51,
+    24
+   ]
+  }
+ ],
+ "layout": {
+  "strategy": "standard",
+  "strategy_label": "beds on the floor",
+  "mirror": null,
+  "score": 86,
+  "free_pct": 72,
+  "free_sqft": 118,
+  "walkway": 30,
+  "tight": false,
+  "reach_pct": 91,
+  "open_patch": [
+   93,
+   81
+  ],
+  "priority_fit": {
+   "sleep": 86,
+   "hosting": 100
+  },
+  "fairness": 92,
+  "zones_sqft": {
+   "you": 50,
+   "roommate": 61
+  },
+  "sides": {
+   "you": "south side",
+   "roommate": "north side"
+  },
+  "pieces": [
+   {
+    "id": 0,
+    "kind": "bed",
+    "owner": "you",
+    "label": "Bed",
+    "ch": "B",
+    "x": 0,
+    "y": 99,
+    "w": 39,
+    "h": 81,
+    "wall": "S",
+    "mode": "head",
+    "tall": false,
+    "size": [
+     80,
+     39
+    ],
+    "access": [
+     [
+      39,
+      99,
+      24,
+      81
+     ]
+    ]
+   },
+   {
+    "id": 1,
+    "kind": "bed",
+    "owner": "roommate",
+    "label": "Bed",
+    "ch": "b",
+    "x": 51,
+    "y": 24,
+    "w": 81,
+    "h": 39,
+    "wall": "E",
+    "mode": "head",
+    "tall": false,
+    "size": [
+     80,
+     39
+    ],
+    "access": [
+     [
+      51,
+      63,
+      81,
+      24
+     ]
+    ]
+   }
+  ],
+  "unplaced": [],
+  "unreachable": [],
+  "closet_reachable": true,
+  "free_wall": [
+   {
+    "wall": "N",
+    "from": 0,
+    "to": 42,
+    "length": 42,
+    "above": []
+   },
+   {
+    "wall": "N",
+    "from": 92,
+    "to": 132,
+    "length": 40,
+    "above": []
+   },
+   {
+    "wall": "S",
+    "from": 0,
+    "to": 132,
+    "length": 132,
+    "above": [
+     "your bed"
+    ]
+   },
+   {
+    "wall": "W",
+    "from": 0,
+    "to": 180,
+    "length": 180,
+    "above": [
+     "your bed"
+    ]
+   },
+   {
+    "wall": "E",
+    "from": 0,
+    "to": 144,
+    "length": 144,
+    "above": [
+     "your roommate's bed"
+    ]
+   }
+  ],
+  "why": [
+   "Kept clear: the door swing, a 12 in buffer in front of the radiator.",
+   "Every piece is reachable on a 30 in walkway from the door.",
+   "Free floor: 118 sq ft of 165 sq ft (72%).",
+   "Biggest open patch: about 93 x 81 in.",
+   "Beds are at least 93 in from the door.",
+   "Fairness: 92% even between the two sides."
+  ]
+ },
+ "alternatives": [],
+ "ascii": [
+  "###############~~~~~~~~~~~~~~~~~##############",
+  "#..............%%%%%%%%%%%%%%%%..............#",
+  "#............................................#",
+  "#............................................#",
+  "#............................................#",
+  "#.................bbbbbbbbbbbbbbbbbbbbbbbbbbb#",
+  "#.................bbbbbbbbbbbbbbbbbbbbbbbbbbb#",
+  "#.................bbbbbbbbbbbbbbbbbbbbbbbbbbb#",
+  "#.................bbbbbbbbbbbbbbbbbbbbbbbbbbb#",
+  "#.................bbbbbbbbbbbbbbbbbbbbbbbbbbb#",
+  "#.................bbbbbbbbbbbbbbbbbbbbbbbbbbb#",
+  "#............................................#",
+  "#............................................#",
+  "#............................................#",
+  "#............................................#",
+  "#............................................#",
+  "#............................................#",
+  "#BBBBBBBBBBBBB...............................#",
+  "#BBBBBBBBBBBBB...............................#",
+  "#BBBBBBBBBBBBB...............................#",
+  "#BBBBBBBBBBBBB...............................#",
+  "#BBBBBBBBBBBBB...............................#",
+  "#BBBBBBBBBBBBB...............................#",
+  "#BBBBBBBBBBBBB...............................#",
+  "#BBBBBBBBBBBBB...............................#",
+  "#BBBBBBBBBBBBB...................::::::::::::=",
+  "#BBBBBBBBBBBBB...................::::::::::::=",
+  "#BBBBBBBBBBBBB...................::::::::::::=",
+  "#BBBBBBBBBBBBB...................::::::::::::=",
+  "#BBBBBBBBBBBBB...................::::::::::::=",
+  "#BBBBBBBBBBBBB...................::::::::::::=",
+  "##############################################"
+ ],
+ "legend": [
+  "# wall",
+  "= door",
+  ": door swing (kept clear)",
+  "~ window",
+  "% radiator",
+  "[ closet door",
+  ". open floor",
+  "B bed",
+  "D desk",
+  "R dresser",
+  "W wardrobe",
+  "L loft bed with desk under",
+  "K bunk beds",
+  "S bookshelf",
+  "N nightstand",
+  "UPPERCASE = you, lowercase = roommate",
+  "north is up; 1 character = 3 in across, 6 in down"
+ ],
+ "storage_hacks": [
+  {
+   "kind": "under-bed",
+   "text": "Under the bed: measure floor to bed frame first. Many dorm beds adjust; bins need about 1 in to spare.",
+   "numbers": []
+  },
+  {
+   "kind": "door",
+   "text": "Back of the room door (34 in wide): an over-the-door organizer or hook rack, no nails needed.",
+   "numbers": [
+    34
+   ]
+  },
+  {
+   "kind": "vertical",
+   "text": "180 in of open west wall above your bed: removable adhesive hooks or shelves (no nails).",
+   "numbers": [
+    180
+   ]
+  },
+  {
+   "kind": "vertical",
+   "text": "144 in of open east wall above your roommate's bed: removable adhesive hooks or shelves (no nails).",
+   "numbers": [
+    144
+   ]
+  },
+  {
+   "kind": "vertical",
+   "text": "132 in of open south wall above your bed: removable adhesive hooks or shelves (no nails).",
+   "numbers": [
+    132
+   ]
+  },
+  {
+   "kind": "bed",
+   "text": "Bedside caddy on the mattress instead of a nightstand: saves about 18 x 18 in of floor.",
+   "numbers": [
+    18
+   ]
+  }
+ ],
+ "shopping": {
+  "budget": 120.0,
+  "scope": "each",
+  "items": [
+   {
+    "id": "comforter",
+    "name": "Twin XL comforter or duvet",
+    "category": "bedding",
+    "qty": 1,
+    "low": 30,
+    "high": 70,
+    "your_low": 30.0,
+    "your_high": 70.0,
+    "shared": false,
+    "permission": false,
+    "why": "sleep"
+   },
+   {
+    "id": "twin-xl-sheets",
+    "name": "Twin XL sheet set",
+    "category": "bedding",
+    "qty": 1,
+    "low": 20,
+    "high": 45,
+    "your_low": 20.0,
+    "your_high": 45.0,
+    "shared": false,
+    "permission": false,
+    "why": "sleep"
+   },
+   {
+    "id": "mattress-protector",
+    "name": "Twin XL waterproof mattress protector",
+    "category": "bedding",
+    "qty": 1,
+    "low": 15,
+    "high": 30,
+    "your_low": 15.0,
+    "your_high": 30.0,
+    "shared": false,
+    "permission": false,
+    "why": "sleep"
+   },
+   {
+    "id": "pillow",
+    "name": "Pillow",
+    "category": "bedding",
+    "qty": 1,
+    "low": 10,
+    "high": 30,
+    "your_low": 10.0,
+    "your_high": 30.0,
+    "shared": false,
+    "permission": false,
+    "why": "sleep"
+   },
+   {
+    "id": "collapsible-hamper",
+    "name": "Collapsible laundry hamper",
+    "category": "storage",
+    "qty": 1,
+    "low": 10,
+    "high": 25,
+    "your_low": 10.0,
+    "your_high": 25.0,
+    "shared": false,
+    "permission": false,
+    "why": "basic"
+   },
+   {
+    "id": "night-light",
+    "name": "Plug-in LED night light",
+    "category": "lighting",
+    "qty": 1,
+    "low": 6,
+    "high": 12,
+    "your_low": 6.0,
+    "your_high": 12.0,
+    "shared": false,
+    "permission": false,
+    "why": "sleep"
+   },
+   {
+    "id": "photo-clips",
+    "name": "Photo string with clips",
+    "category": "comfort",
+    "qty": 1,
+    "low": 8,
+    "high": 15,
+    "your_low": 8.0,
+    "your_high": 15.0,
+    "shared": false,
+    "permission": false,
+    "why": "hosting"
+   },
+   {
+    "id": "shower-caddy",
+    "name": "Portable shower caddy",
+    "category": "basics",
+    "qty": 1,
+    "low": 10,
+    "high": 25,
+    "your_low": 10.0,
+    "your_high": 25.0,
+    "shared": false,
+    "permission": false,
+    "why": "basic"
+   },
+   {
+    "id": "cleaning-kit",
+    "name": "Small cleaning kit (wipes, cloths, spray)",
+    "category": "basics",
+    "qty": 1,
+    "low": 10,
+    "high": 20,
+    "your_low": 5.0,
+    "your_high": 10.0,
+    "shared": true,
+    "permission": false,
+    "why": "basic"
+   },
+   {
+    "id": "trash-can",
+    "name": "Small trash can with lid",
+    "category": "basics",
+    "qty": 1,
+    "low": 8,
+    "high": 20,
+    "your_low": 4.0,
+    "your_high": 10.0,
+    "shared": true,
+    "permission": false,
+    "why": "basic"
+   }
+  ],
+  "total_low": 118.0,
+  "total_high": 272.0,
+  "left_low": 2.0,
+  "within_budget_low": true,
+  "over_at_high": true,
+  "priorities": [
+   "sleep",
+   "hosting"
+  ]
+ },
+ "bring": [],
+ "check_before_bring": [],
+ "roommate_split": {
+  "shared_items": [
+   {
+    "name": "Small cleaning kit (wipes, cloths, spray)",
+    "low": 10,
+    "high": 20,
+    "half_low": 5.0,
+    "half_high": 10.0
+   },
+   {
+    "name": "Small trash can with lid",
+    "low": 8,
+    "high": 20,
+    "half_low": 4.0,
+    "half_high": 10.0
+   }
+  ],
+  "you_buy": [
+   "Small cleaning kit (wipes, cloths, spray)"
+  ],
+  "roommate_buys": [
+   "Small trash can with lid"
+  ],
+  "you_buy_low": 10.0,
+  "roommate_buys_low": 8.0,
+  "sides": {
+   "you": "south side",
+   "roommate": "north side"
+  },
+  "zones_sqft": {
+   "you": 50,
+   "roommate": 61
+  },
+  "fairness": 92,
+  "budget_scope": "each"
+ },
+ "safety": [
+  "Nothing in the door swing or the path to the door.",
+  "Never hang anything from sprinkler heads; never cover a smoke detector.",
+  "Keep about 18 in clear below sprinkler heads (loft and wardrobe tops too).",
+  "Rules differ by school: check your housing rules."
+ ],
+ "assumptions": [
+  "radiator depth not given: assumed 9 in"
+ ],
+ "input": {
+  "name": "Your double (from the photo)",
+  "room": "about 11 ft x 15 ft",
+  "door": "east wall, about 34 in, near the south corner, swings in",
+  "window": "north wall, about 50 in wide, centered",
+  "radiator": "north wall, under the window, about 48 in wide",
+  "provided": "2 twin XL beds",
+  "roommate": "yes",
+  "loft": "ask",
+  "bunk": "no",
+  "budget": "$120 each",
+  "priorities": "sleep, hosting",
+  "estimated": "room, door, window, radiator"
+ },
+ "ignored_lines": [],
+ "files": {
+  "plan": ".dorm/plan.json",
+  "png": ".dorm/layout.png",
+  "svg": ".dorm/layout.svg",
+  "png_renderer": "pillow"
+ }
+}

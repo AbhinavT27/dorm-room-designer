@@ -1,0 +1,18 @@
+# Made-up room for the demo. Fictional building, no real school.
+name: Larkspur Hall 214 (made-up double)
+room: 12 ft x 15 ft
+ceiling: 8 ft 6 in
+door: south wall, 34 in, 40 in from the west corner, swings in, hinge on the west side
+window: north wall, 54 in wide, centered, sill 30 in
+radiator: north wall, under the window, 48 in wide, 9 in deep
+closet: none in the room (two built-in closets are in the entry nook, outside these measurements)
+outlets: west wall 30 in from the north; east wall 30 in from the north; south wall 90 in from the west
+provided: 2 twin XL beds, 2 desks 42x24, 2 dressers 30x20
+roommate: yes
+loft: ask
+bunk: no
+under-bed: 12 in
+budget: $150 each
+priorities: study, storage
+have: bedding, towels
+bring: mini fridge, giant beanbag, LED string lights, extension cord

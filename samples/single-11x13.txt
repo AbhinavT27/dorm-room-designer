@@ -1,0 +1,15 @@
+# Made-up room. Fictional building, no real school.
+name: Birchwood House 3B (made-up single)
+room: 11' x 13'
+ceiling: 9 ft
+door: east wall, 32", 6" from the south corner, swings in
+window: west wall, 40 in, centered
+closet: north wall, 30 in door, 8 in from the west corner, swings out
+outlet: south wall, 30 in from the west
+provided: twin xl bed, desk 40x22, dresser 30x20
+roommate: no
+loft: yes
+under-bed: 7 in
+budget: $100
+priorities: sleep, hosting
+bring: rug, space heater, giant beanbag

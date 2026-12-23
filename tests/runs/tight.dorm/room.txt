@@ -1,0 +1,14 @@
+name: Your double
+room: 12 ft x 15 ft
+door: south wall, 34 in, 20 in from the west corner, swings in
+window: north wall, 54 in wide, centered
+radiator: north wall, under the window, 60 in wide, 10 in deep
+closet: none
+provided: 2 twin XL beds, 2 desks 42x24, 2 dressers 30x20, 2 wardrobes 36x24
+roommate: yes
+loft: ask
+bunk: no
+under-bed: 12 in
+budget: $150 each
+priorities: storage, sleep
+bring: mini fridge, giant beanbag, space heater
