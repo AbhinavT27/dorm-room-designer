@@ -42,7 +42,7 @@ def good_reply(p):
     out += ["", "#### 🛏️ The layout", "Floor plan: `.dorm/layout.png`", "```"] + p["ascii"] + ["```"]
     out += [f"- {w}" for w in L["why"]]
     if L["strategy"] == "loft":
-        out.append("- Both beds are lofted with the desks underneath.")
+        out.append("- Both beds are lofted with the desks underneath." if r["shared"] else "- The bed is lofted with the desk underneath.")
     if L["strategy"] == "bunk":
         out.append("- The beds are bunked.")
     if L["tight"]:
@@ -308,6 +308,92 @@ class TestChecker(unittest.TestCase):
         probs = check_dorm.check(bad, p)
         self.assertTrue(any("estimated" in x for x in probs))
         self.assertTrue(any("measure" in x for x in probs))
+
+
+PLURAL_WORDS = r"\b(?:beds|desks|dressers|wardrobes)\b"
+
+
+class TestSingularWording(unittest.TestCase):
+    """Bug fix: a single room (one occupant) said 'lofted beds' plural. Wording follows the occupant count everywhere."""
+
+    def texts(self, p):
+        L = p["layout"]
+        out = [L["strategy_label"]] + L["why"] + [a["label"] for a in p["alternatives"]] + [h["text"] for h in p["storage_hacks"]]
+        out += [c["flag"]["rule"] for c in p["check_before_bring"]]
+        return out
+
+    def test_single_loft_is_singular_everywhere(self):
+        p = plan_for("single-11x13.txt")
+        self.assertFalse(p["room"]["shared"])
+        self.assertEqual(p["layout"]["strategy_label"], "lofted bed with the desk underneath")
+        self.assertIn("Lofting puts the desk under the bed, which frees the desk's floor space.", p["layout"]["why"])
+        for t in self.texts(p):
+            self.assertNotRegex(t, PLURAL_WORDS, t)
+        self.assertEqual(next(a["label"] for a in p["alternatives"] if a["strategy"] == "standard"), "bed on the floor")
+        self.assertIn("lofting the bed", [c["flag"]["rule"] for c in p["check_before_bring"]])
+        tmp = tempfile.mkdtemp()
+        dorm.run((S / "single-11x13.txt").read_text(), tmp)
+        self.assertIn("lofted bed with the desk underneath", (Path(tmp) / "layout.svg").read_text())
+        self.assertNotIn("lofted beds", (Path(tmp) / "layout.svg").read_text())
+        d = dorm.digest(p)
+        self.assertIn("Best layout: lofted bed with the desk underneath", d)
+        self.assertIn("($100 total)", d)
+
+    def test_single_standard_and_underbed_hack(self):
+        p = plan_for("single-11x13.txt", strategy="standard")
+        self.assertEqual(p["layout"]["strategy_label"], "bed on the floor")
+        for t in self.texts(p):
+            self.assertNotRegex(t, PLURAL_WORDS, t)
+
+    def test_double_stays_plural(self):
+        p = plan_for("double-12x15.txt")
+        self.assertEqual(p["layout"]["strategy_label"], "beds on the floor")
+        self.assertEqual(next(a["label"] for a in p["alternatives"] if a["strategy"] == "loft"), "lofted beds with desks underneath")
+        lp = plan_for("double-12x15.txt", strategy="loft")
+        self.assertIn("Lofting puts each desk under its bed, which frees that desk's floor space.", lp["layout"]["why"])
+
+    def test_checker_message_follows_count(self):
+        p = plan_for("single-11x13.txt")
+        bad = good_reply(p).replace("- The bed is lofted with the desk underneath.", "").replace("Best layout: lofted bed with the desk underneath", "Best layout: up high")
+        bad = bad.replace("Lofting puts the desk under the bed", "Raising puts the desk under the bed").replace("loft", "raise")
+        probs = check_dorm.check(bad, p)
+        self.assertIn("🛏️ the plan lofts the bed; say so", probs)
+
+
+class TestShoppingCsv(unittest.TestCase):
+    def test_demo_writes_shopping_csv(self):
+        import csv
+        with tempfile.TemporaryDirectory() as d:
+            r = subprocess.run([sys.executable, "-I", str(ROOT / "scripts" / "dorm.py"), "--demo"], capture_output=True, text=True, cwd=d)
+            self.assertEqual(r.returncode, 0, r.stderr)
+            self.assertEqual(r.stdout.strip().splitlines()[-1], "Export: .dorm/shopping.csv")
+            p = json.loads((Path(d) / ".dorm" / "plan.json").read_text())
+            with open(Path(d) / ".dorm" / "shopping.csv", newline="", encoding="utf-8") as f:
+                rows = list(csv.reader(f))
+        self.assertEqual(rows[0], ["item", "qty", "why", "price_band_low", "price_band_high", "tier", "notes"])
+        items = p["shopping"]["items"]
+        self.assertEqual(len(rows) - 1, len(items))
+        for row, it in zip(rows[1:], items):
+            self.assertEqual(row[0], it["name"])
+            self.assertEqual(int(row[1]), it["qty"])
+            self.assertEqual(row[2], it["why"])
+            self.assertEqual(row[3], str(it["your_low"]))
+            self.assertEqual(row[4], str(it["your_high"]))
+            self.assertIn(row[5], ("must-have", "nice-to-have"))
+            self.assertEqual(row[5], it["tier"])
+            self.assertIn("check current prices", row[6])
+            if it["shared"]:
+                self.assertIn("your half", row[6])
+        self.assertAlmostEqual(sum(float(r[3]) for r in rows[1:]), p["shopping"]["total_low"], places=2)
+
+    def test_tier_follows_catalog(self):
+        cat = {c["id"]: c for c in dorm.load_catalog()}
+        for it in plan_for("double-12x15.txt")["shopping"]["items"]:
+            self.assertEqual(it["tier"], "must-have" if cat[it["id"]]["essential"] else "nice-to-have")
+
+    def test_checker_allows_saved_line(self):
+        p = plan_for("double-12x15.txt")
+        self.assertEqual(check_dorm.check(good_reply(p) + "\n📎 Saved: .dorm/shopping.csv (the shopping list as a spreadsheet, rough price bands)\n", p), [])
 
 
 class TestRecordedRuns(unittest.TestCase):

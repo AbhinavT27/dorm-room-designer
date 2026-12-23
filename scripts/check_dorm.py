@@ -271,7 +271,7 @@ def check(text, plan):
         if "layout.png" not in lay and "layout.svg" not in lay:
             probs.append("🛏️ should give the floor-plan image path (.dorm/layout.png)")
         if L["strategy"] == "loft" and "loft" not in lay.lower():
-            probs.append("🛏️ the plan lofts the bed(s); say so")
+            probs.append(f"🛏️ the plan lofts the {'beds' if plan['room']['shared'] else 'bed'}; say so")
         if L["strategy"] == "bunk" and "bunk" not in lay.lower():
             probs.append("🛏️ the plan bunks the beds; say so")
         if L["tight"] and not re.search(r"\btight\b|\b24\s*(?:in|\"|-inch)", lay, re.I):

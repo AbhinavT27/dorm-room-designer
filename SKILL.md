@@ -44,7 +44,7 @@ estimated: room, window             # anything you guessed
 python3 scripts/dorm.py .dorm/room.txt [--budget 150] [--priorities study,sleep] [--strategy standard|loft|bunk]
 ```
 
-It places furniture on a 3-inch grid with the door swing, closet door and a 12-inch radiator buffer kept clear, nothing tall in front of a window, and a 30-inch walkway from the door to every piece (24 only when 30 can't work, flagged as tight). It tries many layouts (along walls, head-to-wall, mirrored sides for roommates, lofted, bunked), scores free floor, reach, priorities and roommate fairness, and only picks loft or bunk when `loft: yes` / `bunk: yes`. Then it picks room-specific storage hacks, a budget-fitting list from `references/dorm-catalog.json`, and checks `bring` against `references/commonly-banned.md`. It writes `.dorm/plan.json`, `.dorm/layout.png` and `.dorm/layout.svg`, and prints a digest.
+It places furniture on a 3-inch grid with the door swing, closet door and a 12-inch radiator buffer kept clear, nothing tall in front of a window, and a 30-inch walkway from the door to every piece (24 only when 30 can't work, flagged as tight). It tries many layouts (along walls, head-to-wall, mirrored sides for roommates, lofted, bunked), scores free floor, reach, priorities and roommate fairness, and only picks loft or bunk when `loft: yes` / `bunk: yes`. Then it picks room-specific storage hacks, a budget-fitting list from `references/dorm-catalog.json`, and checks `bring` against `references/commonly-banned.md`. It writes `.dorm/plan.json`, `.dorm/layout.png`, `.dorm/layout.svg` and `.dorm/shopping.csv`, and prints a digest.
 
 **Use its numbers. Don't move furniture, add up prices or estimate floor space in your head.** If they want a change ("put my desk by the window", "what if we loft?"), change the room file or the flags and run it again.
 
@@ -78,6 +78,10 @@ Every entry in `check_before_bring`: what it is, "commonly banned" or "often nee
 
 #### 🤝 Roommate split
 Shared rooms only. Who gets which side (`layout.sides`; if it's a mirror, suggest flipping a coin), each side's floor (`zones_sqft`), and the shared items from `roommate_split`: split in half, or who buys which (`you_buy` / `roommate_buys`). Leave this section out for a single.
+
+Match the wording to the number of people: a single has one bed, one desk and one dresser ("the lofted bed with the desk underneath"), never "beds" or "desks"; a double gets the plural. Use `layout.strategy_label` as written.
+
+End the reply with one line naming the export the script saved: `📎 Saved: .dorm/shopping.csv (the shopping list as a spreadsheet: item, why, rough price band, must-have or nice-to-have)`.
 
 If a shell is available, check the reply before showing it:
 

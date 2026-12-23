@@ -56,6 +56,7 @@ From a photo it estimates the size from things like the bed and the door, labels
 - **🛏️ The layout:** a floor-plan image and an ASCII plan, why it's laid out that way (what's kept clear, walkway width, free floor, desk-to-window distance), and the best alternative, like lofting, with its condition.
 - **📦 Storage hacks:** specific to your room: "12 in of clearance, so bins up to 11 in tall fit", the back of the door, the open wall above your desk.
 - **🛒 Shopping list:** generic items (no brands) with rough price bands, why each one, and the low-end total against your budget. Shared items are split in half.
+- **📎 A shopping spreadsheet** (`.dorm/shopping.csv`): one row per item with why, the rough price band, must-have or nice-to-have and notes. Bands are rough, so check current prices.
 - **🚫 Check before you bring:** what's commonly banned (space heaters, candles, plain extension cords) or often needs permission (mini fridges, lofting), plus how much floor that beanbag would really eat.
 - **🤝 Roommate split:** whose side is whose, how much floor each side gets, and who buys the shared stuff.
 
@@ -73,7 +74,7 @@ Full, unedited outputs from real test runs are in [`tests/runs/`](tests/runs).
 ## The numbers are checked
 
 ```bash
-python3 scripts/dorm.py --demo             # lays out the sample room, writes .dorm/plan.json + .dorm/layout.png
+python3 scripts/dorm.py --demo             # lays out the sample room, writes .dorm/plan.json, layout.png, shopping.csv
 python3 scripts/check_dorm.py reply.md --plan .dorm/plan.json
 ```
 

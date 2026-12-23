@@ -11,6 +11,7 @@ Writes .dorm/plan.json, .dorm/layout.png (Pillow if present, else a plain PNG) a
 Standard library only. Pillow is optional and only makes the PNG prettier.
 """
 import argparse
+import csv
 import json
 import math
 import re
@@ -1285,6 +1286,7 @@ def shopping(catalog, ctx):
         picked.append({"id": it["id"], "name": it["name"], "category": it["category"], "qty": qty * mult,
                        "low": it["low"], "high": it["high"], "your_low": round(lo, 2), "your_high": round(hi, 2),
                        "shared": bool(shared and it["shared"]), "permission": it["permission"],
+                       "tier": "must-have" if it["essential"] else "nice-to-have",
                        "why": ", ".join(sorted(set(it["tags"]) & set(pr))) or ("basic" if it["essential"] else "fits the room")})
     order = {"bedding": 0, "storage": 1, "desk": 2, "lighting": 3, "comfort": 4, "basics": 5}
     picked.sort(key=lambda x: (order.get(x["category"], 9), -x["your_low"]))
@@ -1519,7 +1521,7 @@ def storage_hacks(room, ctx, ev, pieces_out, door, closet):
     elif ub is not None:
         bed_sqft = round(80 * 39 / 144) if not you_bed else round(you_bed["size"][0] * you_bed["size"][1] / 144)
         if ub >= 7:
-            hacks.append({"kind": "under-bed", "text": f"Under the bed: {ub} in of clearance, so bins up to {ub - 1} in tall fit. That's about {bed_sqft} sq ft of hidden storage per bed.", "numbers": [ub, ub - 1, bed_sqft]})
+            hacks.append({"kind": "under-bed", "text": f"Under the bed: {ub} in of clearance, so bins up to {ub - 1} in tall fit. That's about {bed_sqft} sq ft of hidden storage {'per bed' if ctx['shared'] else 'under it'}.", "numbers": [ub, ub - 1, bed_sqft]})
         else:
             hacks.append({"kind": "under-bed", "text": f"Under the bed: only {ub} in of clearance, so flat bins (under {ub} in) or nothing. Bed risers would add height only if your housing rules allow them.", "numbers": [ub]})
     else:
@@ -1547,6 +1549,12 @@ def storage_hacks(room, ctx, ev, pieces_out, door, closet):
 
 WALLNAME = {"N": "north", "S": "south", "E": "east", "W": "west"}
 STRAT_LABEL = {"standard": "beds on the floor", "loft": "lofted beds with desks underneath", "bunk": "bunked beds"}
+STRAT_LABEL_ONE = {"standard": "bed on the floor", "loft": "lofted bed with the desk underneath", "bunk": "bunked beds"}
+
+
+def strat_label(strategy, shared):
+    """Plural for two occupants, singular for one ('lofted bed', not 'lofted beds', in a single)."""
+    return (STRAT_LABEL if shared else STRAT_LABEL_ONE)[strategy]
 
 
 def side_of(room, pieces_out, owner):
@@ -1675,7 +1683,7 @@ def design(text, budget=None, priorities=None, strategy=None):
         if it["permission"]:
             check_items.append({"item": it["name"], "catalog": it["id"], "flag": {"level": "often needs permission", "rule": it["name"], "why": "on your shopping list"}})
     if ch["strategy"] in ("loft", "bunk"):
-        check_items.append({"item": "lofting" if loft_you else "bunking", "catalog": None, "flag": {"level": "often needs permission", "rule": "lofting or bunking beds", "why": "usually needs the hall's kit or staff"}})
+        check_items.append({"item": "lofting" if loft_you else "bunking", "catalog": None, "flag": {"level": "often needs permission", "rule": "lofting or bunking beds" if shared else "lofting the bed", "why": "usually needs the hall's kit or staff"}})
     needs = []
     if "room" in est:
         needs += ["room width (wall to wall)", "room depth"]
@@ -1714,14 +1722,15 @@ def design(text, budget=None, priorities=None, strategy=None):
     elif shared and ev["fairness"] is not None:
         reasons.append(f"Fairness: {ev['fairness']}% even between the two sides.")
     if loft_you:
-        reasons.append("Lofting puts each desk under its bed, which frees that desk's floor space.")
+        reasons.append("Lofting puts each desk under its bed, which frees that desk's floor space." if shared
+                       else "Lofting puts the desk under the bed, which frees the desk's floor space.")
     if ch["strategy"] == "bunk":
         reasons.append("Bunking stacks both beds in one footprint, which frees a whole bed's worth of floor.")
     alternatives = []
     for c in cands:
         if c is ch:
             continue
-        alternatives.append({"strategy": c["strategy"], "label": STRAT_LABEL[c["strategy"]], "score": c["eval"]["score"],
+        alternatives.append({"strategy": c["strategy"], "label": strat_label(c["strategy"], shared), "score": c["eval"]["score"],
                              "free_pct": c["eval"]["free_pct"], "eligible": c["eligible"],
                              "unplaced": len(c["skipped"]),
                              "note": ("doesn't fit everything" if c["skipped"] else "") + ("" if c["eligible"] else ("; " if c["skipped"] else "") + ("only if your housing rules allow lofting" if c["strategy"] == "loft" else "only if both of you want bunks and your housing rules allow it"))})
@@ -1739,7 +1748,7 @@ def design(text, budget=None, priorities=None, strategy=None):
                  "underbed_in": ub, "loft": loft, "bunk": bunk},
         "features": features,
         "keep_clear": named,
-        "layout": {"strategy": ch["strategy"], "strategy_label": STRAT_LABEL[ch["strategy"]], "mirror": ch["mirror"],
+        "layout": {"strategy": ch["strategy"], "strategy_label": strat_label(ch["strategy"], shared), "mirror": ch["mirror"],
                    "score": ev["score"], "free_pct": ev["free_pct"], "free_sqft": ev["free_sqft"], "walkway": ev["walkway"],
                    "tight": ev["walkway"] < WALK, "reach_pct": ev["reach_pct"], "open_patch": ev["open_patch"],
                    "priority_fit": ev["priority_fit"], "fairness": ev["fairness"], "zones_sqft": ev["zones_sqft"],
@@ -1800,7 +1809,7 @@ def digest(plan):
     out += plan["ascii"]
     out.append("Why: " + " ".join(L["why"]))
     out.append("Storage hacks: " + " | ".join(h["text"] for h in plan["storage_hacks"][:4]))
-    out.append(f"Shopping (${s['budget']:g} {s['scope']}): {len(s['items'])} items, low-end ${s['total_low']:g}, high-end ${s['total_high']:g}, "
+    out.append(f"Shopping (${s['budget']:g} {s['scope'] if r['shared'] else 'total'}): {len(s['items'])} items, low-end ${s['total_low']:g}, high-end ${s['total_high']:g}, "
                + ("within budget at the low end" if s["within_budget_low"] else "OVER budget")
                + (", could run over at the high end" if s["over_at_high"] else ""))
     for i in s["items"]:
@@ -1815,16 +1824,37 @@ def digest(plan):
     return "\n".join(out)
 
 
+SHOPPING_CSV_HEADER = ["item", "qty", "why", "price_band_low", "price_band_high", "tier", "notes"]
+
+
+def write_shopping_csv(plan, path):
+    """The shopping list as a spreadsheet: one row per item, the catalog's rough price bands (what you pay: qty and your
+    share already applied, the same numbers as plan.json's your_low / your_high)."""
+    s = plan["shopping"]
+    with open(path, "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(SHOPPING_CSV_HEADER)
+        for i in s["items"]:
+            notes = ["rough price band, not a live price: check current prices"]
+            if i["shared"] and s["scope"] == "each":
+                notes.append(f"shared item: this is your half (full band ${i['low'] * i['qty']:g}-${i['high'] * i['qty']:g})")
+            if i["permission"]:
+                notes.append("often needs permission: check your housing rules")
+            w.writerow([i["name"], i["qty"], i["why"], i["your_low"], i["your_high"], i.get("tier", ""), "; ".join(notes)])
+
+
 def run(text, out_dir=".dorm", **kw):
     plan, room = design(text, **kw)
     od = Path(out_dir)
     od.mkdir(parents=True, exist_ok=True)
     reach = plan.pop("_reach")
     door, windows, radiator, closet = plan.pop("_feat")
-    plan["files"] = {"plan": str(od / "plan.json"), "png": str(od / "layout.png"), "svg": str(od / "layout.svg")}
+    plan["files"] = {"plan": str(od / "plan.json"), "png": str(od / "layout.png"), "svg": str(od / "layout.svg"),
+                     "shopping_csv": str(od / "shopping.csv")}
     plan["files"]["png_renderer"] = render_png(room, plan, od / "layout.png", door, windows, radiator, closet, reach)
     render_svg(room, plan, od / "layout.svg")
     (od / "plan.json").write_text(json.dumps(plan, indent=1, ensure_ascii=False), encoding="utf-8")
+    write_shopping_csv(plan, od / "shopping.csv")
     return plan
 
 
@@ -1849,6 +1879,7 @@ def main(argv=None):
         return 2
     print(digest(plan))
     print(f"Saved {plan['files']['plan']}, {plan['files']['png']}, {plan['files']['svg']}")
+    print(f"Export: {plan['files']['shopping_csv']}")
     return 0
 
 
